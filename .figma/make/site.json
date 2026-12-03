@@ -1,0 +1,10 @@
+{
+  "description": "Manage product labels with CSV import and export, customizable styles with live previews, and single or batch PDF printing with clear product details.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
