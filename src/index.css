@@ -209,15 +209,26 @@
 .compact-label > strong { display: block; font-family: 'Inter:Bold', Inter, sans-serif; font-size: 16px; line-height: 1.2; font-weight: 700; }
 .custom-render { padding: 0; display: block; }
 .custom-render-inner { height: 100%; }
+.database-login { max-width: 420px; margin: 10vh auto; padding: 32px; display: grid; gap: 14px; background: white; border: 1px solid #dce2de; border-radius: 12px; }
+.database-login label { display: grid; gap: 6px; }
+.database-login input { border: 1px solid #cbd3cd; border-radius: 6px; padding: 10px; }
+.database-login button, .database-status button { padding: 6px 12px; border: 1px solid #9bb0a3; border-radius: 6px; margin-right: 8px; }
+.database-status { position: fixed; right: 16px; bottom: 8px; z-index: 20; background: #fff; border: 1px solid #dce2de; border-radius: 6px; padding: 6px 8px; font-size: 12px; }
+.template-barcode { margin-top: 4px; text-align: center; font-size: 6.5px; letter-spacing: 1.2px; }
+.template-barcode .barcode-svg { display: block; width: 100%; max-width: 180px; height: 30px; margin: auto; }
 .print-note { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 7px; padding: 7px 11px; border: 1px solid #d7ded9; border-radius: 6px; color: #66716a; background: #f9faf9df; backdrop-filter: blur(4px); font-size: 8px; white-space: nowrap; }
 .products-page { flex: 1; min-height: 0; overflow: auto; padding: 22px 27px; }
 .products-toolbar { display: flex; gap: 8px; margin-bottom: 16px; }
+.product-category-filter { display: inline-flex; align-items: center; gap: 7px; padding: 0 10px; border: 1px solid var(--line); border-radius: 7px; background: #fff; font-size: 11px; font-weight: 600; white-space: nowrap; }
+.product-category-filter select { max-width: 170px; padding: 8px 2px; background: transparent; outline: none; font-size: 11px; }
 .search { max-width: 400px; height: 36px; display: flex; align-items: center; gap: 8px; padding: 0 11px; margin-right: auto; }
 .search svg { color: #7b867e; flex-shrink: 0; }
 .search input { border: 0; outline: 0; width: 100%; font-size: 11px; }
-.selection-bar { height: 42px; border-radius: 8px 8px 0 0; background: var(--green); color: white; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; font-size: 11px; font-weight: 600; }
+.selection-bar { min-height: 42px; border-radius: 8px 8px 0 0; background: var(--green); color: white; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; padding: 7px 16px; font-size: 11px; font-weight: 600; }
 .selection-bar div, .selection-bar button { display: flex; align-items: center; gap: 7px; }
-.selection-actions { display: flex; gap: 7px; }
+.selection-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+.batch-template { display: flex; align-items: center; gap: 6px; }
+.batch-template select { max-width: 230px; color: #263c30; background: white; border: 1px solid #ffffff4d; border-radius: 5px; padding: 5px; font-size: 10px; }
 .selection-bar button { color: white; border: 1px solid #ffffff4d; border-radius: 5px; background: #ffffff12; padding: 6px 9px; font-size: 10px; }
 .table-card { border: 1px solid var(--line); border-radius: 8px; background: white; overflow-x: auto; }
 .selection-bar + .table-card { border-top: 0; border-radius: 0 0 8px 8px; }

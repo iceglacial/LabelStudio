@@ -1,4 +1,7 @@
 node_modules/
+.pnpm-store/
+__pycache__/
+data/
 dist/
 build/
 .cache/

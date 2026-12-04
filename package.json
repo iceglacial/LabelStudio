@@ -10,9 +10,12 @@
     "format": "oxfmt"
   },
   "dependencies": {
+    "@supabase/supabase-js": "2.89.0",
+    "html2canvas": "1.4.1",
+    "jsbarcode": "3.12.1",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.2",
-    "lucide-react": "^1.86.0",
+    "lucide-react": "1.85.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
